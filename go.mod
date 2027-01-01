@@ -4,7 +4,7 @@ go 1.19
 
 require (
 	github.com/glycerine/rbuf v0.0.0-20190314090850-75b78581bebe
-	github.com/go-errors/errors v1.5.1
+	github.com/go-errors/errors v1.5.3
 	github.com/stretchr/testify v1.9.0
 	golang.org/x/sys v0.25.0
 )
